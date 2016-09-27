@@ -1,7 +1,5 @@
 ### workspace清单
 
-***
-
 * 设计规范
   * 列表页
     * 绿色h4的title
@@ -12,8 +10,8 @@
     * 绿色h4的title
     * 保存按钮置底（确认取消都需要提示框）
     * 价格等输入框带图标
+  * 插件加载必须放到ajax请求的success函数中
 
 ***
 
-https://www.rishiqing.com/app/kanban
-2016年9月26日 `Vacation at 10月1日-5日`
+2016年9月27日 `Vacation at 10月1日-5日`
