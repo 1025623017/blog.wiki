@@ -8,8 +8,9 @@
     * 后列表（分页标签显示总数）
   * edit/add页
     * 绿色h4的title
+    * 必填项红星提示
     * 保存按钮置底（确认取消都需要提示框）
-    * 价格等输入框带图标
+    * 价格等输入框带蓝色图标
 
 <br>
 
@@ -20,6 +21,6 @@
 
 ***
 
-`Vacation at 10月1日-5日`
+`Vacation at 0月0日-0日`
 
-2016年9月27日 &copy; copyright MurphyLeung
+2016年10月7日 &copy; copyright MurphyLeung
