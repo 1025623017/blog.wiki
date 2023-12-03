@@ -1,1 +1,3 @@
-Welcome to the blog wiki!
+>
+> Go to my blog：[http://1025623017.github.io/blog](http://1025623017.github.io/blog)
+>
